@@ -1,0 +1,51 @@
+# Barbarian F.L. (Amiga version) gptk v1
+# P1: oklar + SHIFT (saldiri). P2: I/J/K/L + SPACE (saldiri).
+# Menu: sayi tuslari (Select+duz dugme) ve omuz tuslari.
+# Select+Start = gptokeyb kill (oyundan cik).
+
+# --- P1 hareket: D-pad + sol analog = oklar ---
+dpad_up = up
+dpad_down = down
+dpad_left = left
+dpad_right = right
+left_analog_up = up
+left_analog_down = down
+left_analog_left = left
+left_analog_right = right
+
+# --- P2 hareket: sag analog = I/J/K/L ---
+right_analog_up = i
+right_analog_down = j
+right_analog_left = k
+right_analog_right = l
+
+# --- Saldiri: A/B = SHIFT (P1), X/Y = SPACE (P2) ---
+# Oyun SAG Shift dinliyor (QB64 100303); sol Shift (100304) oyunda hic
+# kullanilmiyor, o yuzden A/B sag Shift gondermeli (onay + saldiri).
+a = rightshift
+b = rightshift
+x = space
+y = space
+
+# --- Menu: Start = ENTER (menuye don), Select = ESC (oyunu birak) ---
+start = enter
+back = esc
+
+# --- Menu sayilari: omuz tuslari (dovuste zararsiz) ---
+l1 = 4
+r1 = 5
+l2 = 6
+r2 = 7
+
+# --- Menu sayilari: Select+duz dugme ---
+a_hk = 1
+b_hk = 2
+x_hk = 3
+y_hk = 0
+l1_hk = ""
+l2_hk = ""
+r1_hk = ""
+r2_hk = ""
+
+deadzone = 8000
+mouse_scale = 4000

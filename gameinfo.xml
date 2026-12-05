@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./barbarian vp tr.sh</path>
+    <name>Barbarian VP Türkçe</name>
+    <desc>Barbarian (F.L. remake, QB64) — Türkçe sürüm. Amiga tarzı kılıç dövüşü, bir veya iki oyuncu, ölümüne düello. Menü: 8 LIDERLER / 9 CIKIS. gptokeyb ile gamepad desteği.</desc>
+    <image>./barbarian-vp-tr/screenshot.png</image>
+    <releasedate>20121221T000000</releasedate>
+    <developer>François Lecornec (F.L.)</developer>
+    <publisher>Volkyport</publisher>
+    <genre>Fighting</genre>
+    <players>2</players>
+  </game>
+</gameList>
