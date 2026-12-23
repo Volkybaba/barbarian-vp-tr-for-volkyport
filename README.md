@@ -34,6 +34,30 @@ Esta é a versão em TURCO: menus, história, créditos e recordes estão em tur
 
 Controles: D-pad / setas para mover, A = confirmar / atacar (Shift direito), X/Y = Espaço (ataque), Start = Enter, Select = Esc. L1/R1/L2/R2 = atalhos de menu 4/5/6/7. Select+Start = sair.
 
+## 中文
+
+Barbarian — François Lecornec ("F.L.") 用 QB64 编写的 Amiga 风格剑术格斗游戏。一名或两名玩家，决一死战。游戏文件已包含，安装后即可游玩。
+
+这是土耳其语版本：菜单、故事、制作名单和纪录均为土耳其语。菜单：8 LIDERLER (Hall of Heroes) / 9 CIKIS（退出）。Hall of Heroes 列表显示 Volkan 的首字母：VT 10000, VS 05000, VO 04000, VL 03000, VK 02000, VY 01000。
+
+操作：D-pad / 方向键移动，A = 确认 / 攻击（右 Shift），X/Y = Space（攻击），Start = Enter，Select = Esc。L1/R1/L2/R2 = 菜单快捷键 4/5/6/7。Select+Start = 退出。
+
+## 日本語
+
+Barbarian — François Lecornec ("F.L.") が QB64 で書いた Amiga スタイルの剣闘ゲーム。1人または2人プレイ、死闘です。ゲームファイルは含まれており、インストール後すぐに遊べます。
+
+これはトルコ語版です：メニュー、ストーリー、クレジット、記録はトルコ語です。メニュー：8 LIDERLER (Hall of Heroes) / 9 CIKIS（終了）。Hall of Heroes リストには Volkan のイニシャルが表示されます：VT 10000, VS 05000, VO 04000, VL 03000, VK 02000, VY 01000。
+
+操作：D-pad / 矢印キーで移動、A = 決定 / 攻撃（右 Shift）、X/Y = Space（攻撃）、Start = Enter、Select = Esc。L1/R1/L2/R2 = メニューショートカット 4/5/6/7。Select+Start = 終了。
+
+## 한국어
+
+Barbarian — François Lecornec ("F.L.")가 QB64로 작성한 Amiga 스타일 검술 격투 게임입니다. 1인 또는 2인 플레이, 죽음의 결투입니다. 게임 파일이 포함되어 있어 설치 후 바로 플레이할 수 있습니다.
+
+이것은 터키어 버전입니다: 메뉴, 이야기, 크레딧, 기록이 터키어입니다. 메뉴: 8 LIDERLER (Hall of Heroes) / 9 CIKIS (종료). Hall of Heroes 목록에는 Volkan의 이니셜이 표시됩니다: VT 10000, VS 05000, VO 04000, VL 03000, VK 02000, VY 01000.
+
+조작: D-pad / 방향키 이동, A = 확인 / 공격 (오른쪽 Shift), X/Y = Space (공격), Start = Enter, Select = Esc. L1/R1/L2/R2 = 메뉴 단축키 4/5/6/7. Select+Start = 종료.
+
 ## Credits / Katkılar / Créditos / Créditos
 
 - Original game: François Lecornec ("F.L.") — Barbarian remake (QB64).
