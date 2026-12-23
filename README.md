@@ -2,6 +2,8 @@
 
 # Barbarian VP Türkçe
 
+![Screenshot](screenshot.png)
+
 ## TR
 
 Barbarian — François Lecornec ("F.L.") tarafından QB64 ile yazılmış Amiga tarzı kılıç dövüşü oyunu. Tek veya iki oyuncu, ölümüne düello. Oyun dosyaları pakete DAHİLDİR, kurar kurmaz oynanır.
